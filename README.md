@@ -1,58 +1,117 @@
-# Next-Generation-Operating-System
-A research project exploring next-generation operating system design through probabilistic scheduling policies, CPU scheduling simulation, and performance evaluation.
-# Operating Systems Research Paper
+# Next-Generation Operating System
 
-## The Next-Generation Operating System in My Mind: Probabilistic Policy over Deterministic Mechanism
+### Probabilistic Policy over Deterministic Mechanism
 
-This directory contains the academic research paper and its supporting visual materials for the proposed next-generation operating system design.
+An academic research project exploring the design of a next-generation operating system through probabilistic decision-making, adaptive CPU scheduling, and performance evaluation.
 
-### Research Overview
+---
 
-This research explores a conceptual next-generation operating system architecture that combines deterministic system mechanisms with probabilistic and adaptive decision-making policies.
+## Overview
 
-The proposed approach investigates how intelligent scheduling policies can improve system responsiveness, resource allocation, and overall performance while maintaining predictable operational safeguards.
+Traditional operating systems rely on deterministic mechanisms to manage system resources and execute processes. This research explores how probabilistic and adaptive policies could improve operating system performance while retaining predictable and controlled system mechanisms.
 
-### Research Objectives
+The project presents a conceptual operating system architecture and investigates adaptive CPU scheduling through simulation-based experiments.
+
+## Research Objectives
 
 - Explore a next-generation operating system architecture.
-- Investigate probabilistic and adaptive CPU scheduling policies.
-- Compare scheduling performance under different workloads.
-- Evaluate responsiveness, waiting time, and scheduling fairness.
-- Examine the balance between adaptive intelligence and deterministic system control.
+- Investigate probabilistic and adaptive scheduling policies.
+- Evaluate CPU scheduling performance under different workloads.
+- Compare responsiveness, waiting time, and scheduling fairness.
+- Examine the balance between intelligent decision-making and deterministic control.
 
-### Directory Contents
+## Key Components
 
-| File / Directory | Description |
-|---|---|
-| `main.tex` | Main LaTeX source of the research paper |
-| `Z25050005_Bushra_Jannath_OS_Final_Paper.pdf` | Compiled research paper in PDF format |
-| `README.txt` | Additional paper documentation |
-| `figures/` | Figures, diagrams, charts, and visual materials used in the paper |
+- **Operating System Architecture:** A conceptual framework for next-generation OS design.
+- **Probabilistic Scheduling:** Adaptive decision-making for CPU scheduling.
+- **Deterministic Mechanisms:** Controlled system operations and safeguards.
+- **Performance Evaluation:** Simulation-based comparison of scheduling policies.
 
-### Figures
+## CPU Scheduling Policies
 
-The `figures/` directory contains the visual materials referenced throughout the research paper, including:
+The simulation investigates three scheduling approaches:
 
-- System architecture diagrams
-- Scheduling and interaction models
-- Conceptual design illustrations
-- CPU scheduling performance results
-- Sensitivity analysis figures
+1. **Round Robin (RR):** A conventional time-sharing scheduling algorithm.
+2. **Learned-Style Scheduler:** A scheduler using predicted remaining processing time.
+3. **Guarded Adaptive Scheduler:** An adaptive scheduling approach with a protective waiting-time envelope.
 
-### Simulation
+## Repository Structure
 
-The CPU scheduling simulation source code and execution materials are maintained separately in the repository's `simulation/` directory.
+```text
+Next-Generation-Operating-System/
+│
+├── README.md
+│
+├── paper/
+│   ├── README.md
+│   ├── main.tex
+│   ├── Z25050005_Bushra_Jannath_OS_Final_Paper.pdf
+│   └── figures/
+│
+└── simulation/
+    ├── sim.py
+    ├── make_figures.py
+    ├── run_output.txt
+    └── README_sim.txt
+```
 
-Refer to `simulation/README_sim.txt` for simulation instructions and implementation details.
+## Running the Simulation
 
-### Compilation
+### Requirements
 
-The research paper is written in LaTeX and uses the IEEE conference paper format.
+- Python 3.8 or later
+- Matplotlib (required for figure generation)
 
-To compile the paper, use a LaTeX environment with the required IEEE template and dependencies.
+### Run the CPU Scheduling Simulation
 
-### AI-Assisted Development Disclosure
+Open a terminal in the repository directory and execute:
+
+```bash
+cd simulation
+python3 sim.py
+```
+
+### Generate Figures
+
+```bash
+python3 make_figures.py ../paper/figures
+```
+
+For additional instructions, refer to `simulation/README_sim.txt`.
+
+## Research Paper
+
+The complete research paper, LaTeX source, and supporting figures are available in the [`paper/`](paper/) directory.
+
+- [Read the Research Paper (PDF)](paper/Z25050005_Bushra_Jannath_OS_Final_Paper.pdf)
+- [View LaTeX Source](paper/main.tex)
+- [Paper Documentation](paper/README.md)
+
+## Technologies Used
+
+- Python
+- LaTeX
+- Matplotlib
+- Git and GitHub
+
+## AI-Assisted Development Disclosure
 
 AI tools, including Claude, ChatGPT, and DeepSeek, were used during selected stages of research support, reference review, summarization, and content development.
 
-The CPU scheduling simulation implementation (`sim.py`) was generated with Claude based on the research requirements and design description provided by the author. Selected analytical paragraphs in Section VIII
+The CPU scheduling simulation implementation (`sim.py`) was generated with Claude based on the research requirements and design description provided by the author. Selected analytical paragraphs in Section VIII were also drafted with AI assistance.
+
+The research direction, project requirements, and final review were author-directed. AI-assisted contributions are disclosed to maintain transparency regarding the development process.
+
+## Scope and Limitations
+
+This project presents a research-oriented conceptual operating system design and a simulation-based evaluation of CPU scheduling policies. The simulation is an experimental model and does not represent a complete production operating system.
+
+## Author
+
+**Bushra Jannath**  
+Student ID: Z25050005  
+Changchun University of Science and Technology
+
+---
+
+*Academic Research Project — Operating Systems*
