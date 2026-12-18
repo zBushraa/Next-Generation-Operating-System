@@ -23,7 +23,7 @@ The proposed approach investigates how intelligent scheduling policies can impro
 | File / Directory | Description |
 |---|---|
 | `main.tex` | Main LaTeX source of the research paper |
-| `Z25050005_Bushra_Jannath_OS_Final_Paper.pdf` | Compiled research paper in PDF format |
+| `[Download Final Paper (PDF)](./paper/Z25050005_%E5%B8%83%E4%BB%80%E5%A1%94%20Bushra%20Jannath_.OS_Final_paper.pdf)` | Compiled research paper in PDF format |
 | `README.txt` | Additional paper documentation |
 | `figures/` | Figures, diagrams, charts, and visual materials used in the paper |
 
