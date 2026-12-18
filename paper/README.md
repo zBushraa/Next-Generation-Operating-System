@@ -23,9 +23,23 @@ The proposed approach investigates how intelligent scheduling policies can impro
 | File / Directory | Description |
 |---|---|
 | `main.tex` | Main LaTeX source of the research paper |
-| `[Download Final Paper (PDF)](./Z25050005_%E5%B8%83%E4%BB%80%E5%A1%94%20Bushra%20Jannath_.OS_Final_paper.pdf)` | Compiled research paper in PDF format |
+| [Download Final Paper (PDF)](./Z25050005_%E5%B8%83%E4%BB%80%E5%A1%94%20Bushra%20Jannath_.OS_Final_paper.pdf) | Compiled research paper in PDF format |
 | `README.txt` | Additional paper documentation |
-| `figures/` | Figures, diagrams, charts, and visual materials used in the paper |
+| [`figures/`](./figures/) | Contains nine figures, diagrams, charts, and visual materials used in the paper |
+
+### Figures
+
+The `figures/` directory contains the visual materials used in the research paper:
+
+- `fig1_thesis.png`
+- `fig2_interaction.png`
+- `fig3_architecture.png`
+- `fig4_scheduler.png`
+- `fig5_intent_api.png`
+- `fig6_scenario.png`
+- `fig7_results.png`
+- `fig8_sensitivity.png`
+- `logo.png`paper |
 
 ### Figures
 
