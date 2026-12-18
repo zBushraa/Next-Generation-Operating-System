@@ -83,7 +83,7 @@ For additional instructions, refer to `simulation/README_sim.txt`.
 
 The complete research paper, LaTeX source, and supporting figures are available in the [`paper/`](paper/) directory.
 
-- [Read the Research Paper (PDF)](paper/Z25050005_Bushra_Jannath_OS_Final_Paper.pdf)
+- [Read the Research Paper (PDF)]([Download Final Paper (PDF)](./paper/Z25050005_%E5%B8%83%E4%BB%80%E5%A1%94%20Bushra%20Jannath_.OS_Final_paper.pdf))
 - [View LaTeX Source](paper/main.tex)
 - [Paper Documentation](paper/README.md)
 
